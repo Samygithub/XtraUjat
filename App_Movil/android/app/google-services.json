@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775145747429",
+    "project_id": "xtraujat-9ed20",
+    "storage_bucket": "xtraujat-9ed20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775145747429:android:71fff355cc338eca48f50c",
+        "android_client_info": {
+          "package_name": "com.ujat.xtraujatmobil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG3yOnHDvO31KXg3JB6rzbU0jfOUI9xi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
